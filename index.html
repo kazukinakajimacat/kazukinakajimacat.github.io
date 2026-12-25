@@ -178,6 +178,7 @@ blockquote::before{content:"“";position:absolute;top:-6px;left:16px;font-size:
 .app:hover{transform:translateY(-4px)}
 .app img{aspect-ratio:4/3;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line)}
 .app img.logo{object-fit:contain;object-position:center;padding:28px 24px;background:#fff}
+.app img.logo-pitch{background:#203F34} /* ロゴの地の緑とそろえる */
 .app .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
 .app p{font-size:.88rem;line-height:1.8}
 .app .more{margin-top:auto;padding-top:6px}
@@ -519,16 +520,16 @@ footer .sns a:hover{border-color:var(--engawa)}
     <p class="lead" style="margin-bottom:32px;max-width:none"><span class="ib">AIを活用して、サービスづくりに挑戦しています。</span><span class="ib"><span class="ib">人事の仕事の中で感じた不便や、家族・趣味の「あったらいいな」を、</span><span class="ib">企画から設計・開発・公開まで自分の手で形にしています。</span></span></p>
     <div class="grid g3">
       <a class="card app reveal" href="https://kazukinakajimacat.github.io/keisan-renshu/" target="_blank" rel="noopener">
-        <img class="logo" src="images/shugyo-logo.png" alt="まいにち しゅぎょう ロゴ" loading="lazy">
+        <img class="logo" src="images/shugyo-logo.png?v=2" alt="まいにち しゅぎょう ロゴ" loading="lazy">
         <div class="body">
           <span class="label">学習アプリ</span>
           <h3>まいにち しゅぎょう</h3>
-          <p>小学1年生が、たし算・ひき算・とけい・かんじを毎日楽しく続けるための練習ページです。ねこの みー と いぬの ころ が、いっしょに応援します。</p>
+          <p>小学1年生が、たし算・ひき算・とけい・かんじ・えいごを毎日楽しく続けるための練習ページです。ねこの みー と いぬの ころ が、いっしょに応援します。</p>
           <span class="more">ひらく →</span>
         </div>
       </a>
       <a class="card app reveal" href="https://kazukinakajimacat.github.io/utm-builder-cat/" target="_blank" rel="noopener">
-        <img src="images/app-utm-builder-cat.jpg" alt="流入計測URL作成ツール の画面" loading="lazy">
+        <img class="logo" src="images/utm-builder-logo.svg" alt="UTM Builder ロゴ" loading="lazy">
         <div class="body">
           <span class="label">採用広報ツール</span>
           <h3>流入計測URL作成ツール ( UTM Builder )</h3>
@@ -537,7 +538,7 @@ footer .sns a:hover{border-color:var(--engawa)}
         </div>
       </a>
       <a class="card app reveal" href="https://kazukinakajimacat.github.io/formation_maker_cat/" target="_blank" rel="noopener">
-        <img src="images/app-formation_maker_cat.jpg" alt="Formation Maker の画面" loading="lazy">
+        <img class="logo logo-pitch" src="images/formation-maker-logo.svg" alt="Formation Maker ロゴ" loading="lazy">
         <div class="body">
           <span class="label">サッカー</span>
           <h3>Formation Maker</h3>
