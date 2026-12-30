@@ -182,6 +182,12 @@ blockquote::before{content:"“";position:absolute;top:-6px;left:16px;font-size:
 .app .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
 .app p{font-size:.88rem;line-height:1.8}
 .app .more{margin-top:auto;padding-top:6px}
+.tools{margin-top:48px}
+.tools h3{margin-bottom:12px}
+.tools ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);column-gap:56px}
+.tools li{padding:12px 0}
+.tools b{display:block;font-weight:700;color:var(--sumi);font-size:.95rem}
+.tools span{display:block;font-size:.85rem;line-height:1.8}
 
 /* ===== ブログ・記事 ===== */
 .blog{padding:26px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .25s}
@@ -321,6 +327,7 @@ footer .sns a:hover{border-color:var(--engawa)}
   .magazine{flex-direction:column;align-items:stretch;gap:14px;padding:16px}
   .magazine img{width:100%}
   .sidework ul{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row;padding:0}
+  .tools ul{grid-template-columns:1fr}
   .pc-month{padding:16px 12px 14px}
   .pc-grid{gap:2px}
   .pc-day{border-radius:10px;font-size:.82rem}
@@ -546,6 +553,16 @@ footer .sns a:hover{border-color:var(--engawa)}
           <span class="more">ひらく →</span>
         </div>
       </a>
+    </div>
+    <div class="tools reveal">
+      <h3>そのほかにつくったもの</h3>
+      <ul>
+        <li><b>制作室 ( KAZUKI AI OFFICE )</b><span>AIの作業のようすを、ドット絵の部屋で見られるMacアプリ（非公開）</span></li>
+        <li><b>Scout Composer</b><span>求人票と経歴をもとに、スカウト文の下書きを作るMacアプリ（非公開）</span></li>
+        <li><b>共通デザインルール</b><span>つくるものの色・文字・余白をそろえる決まりと部品</span></li>
+        <li><b>コードの自動チェック</b><span>AIが書いたコードを、別のAIが確かめるしくみ</span></li>
+        <li><b>ニュースのまとめ</b><span>気になるサイトの記事を集めて、1週間の流れをまとめるしくみ</span></li>
+      </ul>
     </div>
   </div>
 </section>
