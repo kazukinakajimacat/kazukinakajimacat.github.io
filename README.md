@@ -1,8 +1,19 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.png">
+    <img src="images/logo-light.png" alt="Kazuki Nakajima のロゴ。黒猫のエンブレム" width="480">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://kazukinakajimacat.github.io/"><b>▶ ページを見る</b></a>
+</p>
+
 # Kazuki Nakajima — Profile
 
 中島 一貴（Talent Success Partner）のプロフィールページです。
 
-**▶ https://kazukinakajimacat.github.io/**
+**公開ページ：** https://kazukinakajimacat.github.io/
 
 ## 載せているもの
 
